@@ -1,0 +1,70 @@
+{
+  "customers": [
+    {
+      "id": "cus-01",
+      "name": "Elena Rostova",
+      "company": "Northstar Logistics",
+      "email": "elena@northstar.io",
+      "status": "Active",
+      "plan": "Enterprise",
+      "mrr": 4200,
+      "owner": "Jane Moore",
+      "lastActivity": "2 hours ago"
+    },
+    {
+      "id": "cus-02",
+      "name": "Marcus Vance",
+      "company": "Vance Studio",
+      "email": "marcus@vancestudio.co",
+      "status": "Onboarding",
+      "plan": "Growth",
+      "mrr": 1450,
+      "owner": "Liam Patel",
+      "lastActivity": "Yesterday"
+    },
+    {
+      "id": "cus-03",
+      "name": "Hannah Kim",
+      "company": "Brightline Health",
+      "email": "hannah.kim@brightline.org",
+      "status": "Active",
+      "plan": "Enterprise",
+      "mrr": 6800,
+      "owner": "Jane Moore",
+      "lastActivity": "18 mins ago"
+    },
+    {
+      "id": "cus-04",
+      "name": "Daniel Okafor",
+      "company": "Kestrel Retail",
+      "email": "daniel@kestrel.shop",
+      "status": "At Risk",
+      "plan": "Growth",
+      "mrr": 980,
+      "owner": "Sofia Chen",
+      "lastActivity": "5 days ago"
+    },
+    {
+      "id": "cus-05",
+      "name": "Claire Moreau",
+      "company": "Atelier Cloud",
+      "email": "claire@ateliercloud.fr",
+      "status": "Active",
+      "plan": "Starter",
+      "mrr": 390,
+      "owner": "Liam Patel",
+      "lastActivity": "4 hours ago"
+    },
+    {
+      "id": "cus-06",
+      "name": "Noah Lindqvist",
+      "company": "Fjord Robotics",
+      "email": "noah@fjordrobotics.se",
+      "status": "Active",
+      "plan": "Enterprise",
+      "mrr": 5100,
+      "owner": "Jane Moore",
+      "lastActivity": "1 day ago"
+    }
+  ]
+}

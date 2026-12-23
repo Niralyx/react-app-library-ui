@@ -1,0 +1,9 @@
+{
+  "workspaceName": "Locally inc.",
+  "workspaceSlug": "locally-inc",
+  "supportEmail": "ops@locally.inc",
+  "defaultCurrency": "USD",
+  "autoSyncApps": true,
+  "emailDigest": true,
+  "auditLogging": false
+}

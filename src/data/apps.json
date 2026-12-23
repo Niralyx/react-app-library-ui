@@ -1,0 +1,465 @@
+{
+  "totalCatalogCount": 64,
+  "categories": [
+    "All",
+    "Collaboration",
+    "Development",
+    "CRM",
+    "Emails",
+    "Finance",
+    "Communication",
+    "Others"
+  ],
+  "apps": [
+    {
+      "id": "stripe-mcp",
+      "name": "Stripe MCP",
+      "brandKey": "stripe",
+      "badge": "Essential",
+      "category": "Finance",
+      "section": "Recommended",
+      "recommended": true,
+      "connected": true,
+      "headline": "Import payments and refunds into Transactions",
+      "description": "Manage your payments seamlessly with Stripe MCP. This platform allows you to handle transactions, track revenue, and reconcile invoices.",
+      "tags": ["Accounting", "Finance", "Payment", "Billing", "Payouts", "Webhooks"],
+      "agent": "Rune",
+      "permissions": [
+        "Read payment intents, charges, and refunds",
+        "Sync customer billing profiles into Locally",
+        "Emit real-time webhook events for payouts"
+      ],
+      "developer": "Stripe, Inc.",
+      "version": "2.4.0"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "brandKey": "slack",
+      "category": "Communication",
+      "section": "Recommended",
+      "recommended": true,
+      "connected": true,
+      "headline": "Post workflow updates and alerts to channels",
+      "description": "Connect with your team effortlessly using Slack. This messaging app enables real time communication, file sharing, and channel alerts.",
+      "tags": ["Communication", "Team", "Messaging", "Alerts"],
+      "agent": "Rune",
+      "permissions": [
+        "Post workflow alerts to public and private channels",
+        "Read user directory for mention mapping",
+        "Create interactive approval messages"
+      ],
+      "developer": "Salesforce / Slack",
+      "version": "3.1.2"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "brandKey": "notion",
+      "badge": "Workspace",
+      "category": "Collaboration",
+      "section": "Recommended",
+      "recommended": true,
+      "connected": false,
+      "headline": "Publish digests and link pages to records",
+      "description": "Connect Notion to organize your documents, projects, and notes alongside your CRM agents.",
+      "tags": ["Productivity", "Workspace", "Notes", "Docs", "Wiki"],
+      "agent": "Rune",
+      "permissions": [
+        "Read and link workspace databases",
+        "Create customer summary pages",
+        "Sync bi-directional task status"
+      ],
+      "developer": "Notion Labs, Inc.",
+      "version": "1.9.4"
+    },
+    {
+      "id": "email-inbox",
+      "name": "Email inbox",
+      "brandKey": "email",
+      "category": "Emails",
+      "section": "Recommended",
+      "recommended": true,
+      "connected": true,
+      "headline": "Thread customer emails into Messages",
+      "description": "Connect a shared mailbox so customer emails thread into Messages automatically and replies go out from your own domain.",
+      "tags": ["Email", "Messages", "Inbox"],
+      "agent": "Rune",
+      "permissions": [
+        "Read incoming support and sales threads",
+        "Send replies via verified SMTP/OAuth",
+        "Attach incoming files to customer timelines"
+      ],
+      "developer": "Locally Core",
+      "version": "4.0.1"
+    },
+    {
+      "id": "google-calendar",
+      "name": "Google Calendar",
+      "brandKey": "google-calendar",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": true,
+      "headline": "Book check-ins and see meetings on records",
+      "description": "Organize your schedule efficiently with Google Calendar. Sync your events, set reminders, and share your calendar with other team members.",
+      "tags": ["Scheduling", "Calendar", "Meetings", "Reminders", "Sync"],
+      "agent": "Rune",
+      "permissions": [
+        "Read availability and scheduled meetings",
+        "Create calendar invites from customer records",
+        "Sync attendee responses automatically"
+      ],
+      "developer": "Google LLC",
+      "version": "2.8.0"
+    },
+    {
+      "id": "jira-work-management",
+      "name": "Jira Work Management",
+      "brandKey": "jira",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": false,
+      "headline": "Plan onboarding projects for business teams",
+      "description": "Run onboarding and account projects for non-engineering teams in Jira Work Management.",
+      "tags": ["Projects", "Onboarding", "Tasks"],
+      "agent": "Rune",
+      "permissions": [
+        "Create and update onboarding boards",
+        "Link Jira tasks to customer accounts",
+        "Track milestone completion dates"
+      ],
+      "developer": "Atlassian",
+      "version": "2.1.5"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "brandKey": "linear",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": false,
+      "headline": "Turn customer feedback into Linear issues",
+      "description": "Send customer requests to Linear and know which accounts are waiting on each issue.",
+      "tags": ["Issues", "Roadmap", "Product"],
+      "agent": "Rune",
+      "permissions": [
+        "Create issues with customer metadata",
+        "Subscribe to issue state transitions",
+        "Surface roadmap progress on accounts"
+      ],
+      "developer": "Linear Orbit, Inc.",
+      "version": "3.0.0"
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "brandKey": "dropbox",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": false,
+      "headline": "Attach Dropbox files to records",
+      "description": "Store contracts, proposals and onboarding files in Dropbox and access previews from customer records.",
+      "tags": ["Files", "Storage", "Contracts"],
+      "agent": "Rune",
+      "permissions": [
+        "Browse shared team folders",
+        "Attach file references to quotes and contracts",
+        "Generate expiring preview links"
+      ],
+      "developer": "Dropbox, Inc.",
+      "version": "1.6.2"
+    },
+    {
+      "id": "onedrive",
+      "name": "OneDrive",
+      "brandKey": "onedrive",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": false,
+      "headline": "Attach OneDrive files to records",
+      "description": "Keep files in OneDrive and link them to the customers and deals your team manages.",
+      "tags": ["Files", "Microsoft 365", "Storage"],
+      "agent": "Rune",
+      "permissions": [
+        "Read selected OneDrive folders",
+        "Link Word, Excel, and PDF assets",
+        "Preserve Microsoft 365 permissions"
+      ],
+      "developer": "Microsoft Corporation",
+      "version": "2.2.0"
+    },
+    {
+      "id": "onenote",
+      "name": "OneNote",
+      "brandKey": "onenote",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": false,
+      "headline": "File meeting notes under customers",
+      "description": "Write meeting notes in OneNote and see them on the customer record without duplicate entry.",
+      "tags": ["Notes", "Meetings", "Microsoft 365"],
+      "agent": "Rune",
+      "permissions": [
+        "Read designated OneNote notebooks",
+        "Index meeting summaries by account",
+        "Create follow-up notes from calls"
+      ],
+      "developer": "Microsoft Corporation",
+      "version": "1.4.8"
+    },
+    {
+      "id": "microsoft-word",
+      "name": "Microsoft Word",
+      "brandKey": "word",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": false,
+      "headline": "Generate contracts and proposals as Word files",
+      "description": "Create proposals and contract documents in Word, filled in from CRM data.",
+      "tags": ["Documents", "Contracts", "Microsoft 365"],
+      "agent": "Rune",
+      "permissions": [
+        "Generate .docx proposals from CRM templates",
+        "Save documents to shared folders"
+      ],
+      "developer": "Microsoft Corporation",
+      "version": "2.0.0"
+    },
+    {
+      "id": "microsoft-excel",
+      "name": "Microsoft Excel",
+      "brandKey": "excel",
+      "badge": "Essential",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": false,
+      "headline": "Export tables and sync spreadsheets",
+      "description": "Create and analyze spreadsheets with Microsoft Excel. Utilize powerful formulas, pivot tables, and data visualization tools to...",
+      "tags": ["Spreadsheets", "Analytics", "Microsoft 365"],
+      "agent": "Rune",
+      "permissions": [
+        "Export CRM tables to Excel workbooks",
+        "Read and sync workbook ranges"
+      ],
+      "developer": "Microsoft Corporation",
+      "version": "2.3.0"
+    },
+    {
+      "id": "microsoft-powerpoint",
+      "name": "Microsoft PowerPoint",
+      "brandKey": "powerpoint",
+      "category": "Collaboration",
+      "section": "Collaboration",
+      "recommended": false,
+      "connected": false,
+      "headline": "Build QBR decks from account data",
+      "description": "Turn account data into PowerPoint decks for quarterly business reviews.",
+      "tags": ["Presentations", "QBR", "Microsoft 365"],
+      "agent": "Rune",
+      "permissions": [
+        "Generate slide decks from customer metrics",
+        "Attach exported decks to accounts"
+      ],
+      "developer": "Microsoft Corporation",
+      "version": "1.8.0"
+    },
+    {
+      "id": "webhooks",
+      "name": "Webhooks",
+      "brandKey": "webhooks",
+      "category": "Development",
+      "section": "Development",
+      "recommended": false,
+      "connected": false,
+      "headline": "Send CRM events to any URL as JSON",
+      "description": "Emit real-time signed JSON payloads to external endpoints whenever records change.",
+      "tags": ["Developer", "Events", "Automation"],
+      "agent": "Rune",
+      "permissions": [
+        "Subscribe to record create and update events",
+        "Sign outbound HTTP payloads"
+      ],
+      "developer": "Locally Core",
+      "version": "1.5.0"
+    },
+    {
+      "id": "csv-import",
+      "name": "CSV import",
+      "brandKey": "csv",
+      "category": "Others",
+      "section": "Others",
+      "recommended": false,
+      "connected": false,
+      "headline": "Import customers and contracts from a spreadsheet",
+      "description": "Upload CSV or XLSX files with column mapping and duplicate validation.",
+      "tags": ["Import", "Data", "Spreadsheets"],
+      "agent": "Rune",
+      "permissions": [
+        "Validate and batch import customer rows",
+        "Preview schema mappings"
+      ],
+      "developer": "Locally Core",
+      "version": "2.0.1"
+    },
+    {
+      "id": "rest-api",
+      "name": "REST API",
+      "brandKey": "rest-api",
+      "category": "Development",
+      "section": "Development",
+      "recommended": false,
+      "connected": false,
+      "headline": "Read and write records with scoped API keys",
+      "description": "Programmatically query leads, customers, invoices, and workflows using REST tokens.",
+      "tags": ["Developer", "API"],
+      "agent": "Rune",
+      "permissions": [
+        "Manage scoped API keys",
+        "Read and write CRM resources"
+      ],
+      "developer": "Locally Core",
+      "version": "3.4.0"
+    },
+    {
+      "id": "google-meet",
+      "name": "Google Meet",
+      "brandKey": "google-meet",
+      "category": "Communication",
+      "section": "Communication",
+      "recommended": false,
+      "connected": true,
+      "headline": "Schedule customer calls with a Meet link",
+      "description": "Attach Google Meet links automatically to customer invites and log attendance.",
+      "tags": ["Meetings", "Video", "Calls"],
+      "agent": "Rune",
+      "permissions": [
+        "Generate Google Meet video rooms",
+        "Log meeting links on customer records"
+      ],
+      "developer": "Google LLC",
+      "version": "2.1.0"
+    },
+    {
+      "id": "microsoft-teams",
+      "name": "Microsoft Teams",
+      "brandKey": "teams",
+      "category": "Communication",
+      "section": "Communication",
+      "recommended": false,
+      "connected": true,
+      "headline": "Schedule customer calls on Teams",
+      "description": "Create Microsoft Teams meetings and post account notifications directly into channels.",
+      "tags": ["Meetings", "Video", "Microsoft 365"],
+      "agent": "Rune",
+      "permissions": [
+        "Create Teams meeting links",
+        "Send adaptive cards to channels"
+      ],
+      "developer": "Microsoft Corporation",
+      "version": "2.3.1"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "brandKey": "discord",
+      "category": "Communication",
+      "section": "Communication",
+      "recommended": false,
+      "connected": false,
+      "headline": "Post updates to your community server",
+      "description": "Send release notes, customer escalations, and onboarding alerts to Discord channels.",
+      "tags": ["Community", "Chat", "Notifications"],
+      "agent": "Rune",
+      "permissions": [
+        "Post messages to selected Discord channels",
+        "Read server member roles"
+      ],
+      "developer": "Discord Inc.",
+      "version": "1.7.0"
+    },
+    {
+      "id": "outlook",
+      "name": "Outlook",
+      "brandKey": "outlook",
+      "category": "Emails",
+      "section": "Others",
+      "recommended": false,
+      "connected": false,
+      "headline": "Sync Outlook email and meetings",
+      "description": "Thread Microsoft 365 emails onto customer timelines and sync calendar invites automatically.",
+      "tags": ["Email", "Calendar", "Microsoft 365"],
+      "agent": "Rune",
+      "permissions": [
+        "Read and send Outlook mail threads",
+        "Sync Microsoft 365 calendar events"
+      ],
+      "developer": "Microsoft Corporation",
+      "version": "2.4.2"
+    },
+    {
+      "id": "statuspage",
+      "name": "Statuspage",
+      "brandKey": "statuspage",
+      "category": "Development",
+      "section": "Development",
+      "recommended": false,
+      "connected": false,
+      "headline": "Warn account owners about incidents",
+      "description": "Surface active uptime incidents and maintenance windows directly inside customer accounts.",
+      "tags": ["Status", "Incidents", "Uptime"],
+      "agent": "Rune",
+      "permissions": [
+        "Subscribe to incident status webhooks",
+        "Read component health metrics"
+      ],
+      "developer": "Atlassian",
+      "version": "1.3.4"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "brandKey": "github",
+      "category": "Development",
+      "section": "Development",
+      "recommended": false,
+      "connected": true,
+      "headline": "Link pull requests and releases to accounts",
+      "description": "Track engineering fixes tied to customer tickets and notify account owners when PRs ship.",
+      "tags": ["Engineering", "PRs", "Releases"],
+      "agent": "Rune",
+      "permissions": [
+        "Read repository issues and pull requests",
+        "Listen to deployment webhook events"
+      ],
+      "developer": "GitHub, Inc.",
+      "version": "2.7.1"
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "brandKey": "hubspot",
+      "category": "CRM",
+      "section": "CRM",
+      "recommended": false,
+      "connected": false,
+      "headline": "Keep leads and deal stages synchronized",
+      "description": "Mirror contacts, lifecycle stages, and campaign attribution between HubSpot and Locally.",
+      "tags": ["CRM", "Contacts", "Pipeline"],
+      "agent": "Rune",
+      "permissions": [
+        "Read and write CRM contacts and deals",
+        "Sync custom lifecycle properties"
+      ],
+      "developer": "HubSpot, Inc.",
+      "version": "3.2.0"
+    }
+  ]
+}

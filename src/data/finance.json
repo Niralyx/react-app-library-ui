@@ -1,0 +1,110 @@
+{
+  "balances": [
+    {
+      "id": "bal-1",
+      "label": "Available Balance",
+      "amount": 142850,
+      "delta": "+12.4% this month",
+      "note": "Settled via Stripe MCP"
+    },
+    {
+      "id": "bal-2",
+      "label": "Pending Payouts",
+      "amount": 18420,
+      "delta": "Clears in 2 business days",
+      "note": "4 batches queued"
+    },
+    {
+      "id": "bal-3",
+      "label": "Overdue Receivables",
+      "amount": 6350,
+      "delta": "3 open invoices",
+      "note": "Automated reminders active"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "number": "INV-2048",
+      "customer": "Northstar Logistics",
+      "amount": 4200,
+      "status": "Paid",
+      "issuedDate": "2026-12-01",
+      "dueDate": "2026-12-15"
+    },
+    {
+      "id": "inv-2",
+      "number": "INV-2049",
+      "customer": "Brightline Health",
+      "amount": 6800,
+      "status": "Pending",
+      "issuedDate": "2026-12-10",
+      "dueDate": "2026-12-24"
+    },
+    {
+      "id": "inv-3",
+      "number": "INV-2050",
+      "customer": "Kestrel Retail",
+      "amount": 980,
+      "status": "Overdue",
+      "issuedDate": "2026-11-18",
+      "dueDate": "2026-12-02"
+    },
+    {
+      "id": "inv-4",
+      "number": "INV-2051",
+      "customer": "Fjord Robotics",
+      "amount": 5100,
+      "status": "Paid",
+      "issuedDate": "2026-12-12",
+      "dueDate": "2026-12-26"
+    },
+    {
+      "id": "inv-5",
+      "number": "INV-2052",
+      "customer": "Vance Studio",
+      "amount": 1450,
+      "status": "Pending",
+      "issuedDate": "2026-12-18",
+      "dueDate": "2027-01-01"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn-1",
+      "date": "2026-12-22",
+      "description": "Subscription renewal — INV-2048",
+      "source": "Stripe MCP",
+      "amount": 4200,
+      "type": "Credit",
+      "status": "Completed"
+    },
+    {
+      "id": "txn-2",
+      "date": "2026-12-21",
+      "description": "Enterprise annual seat expansion",
+      "source": "Stripe MCP",
+      "amount": 5100,
+      "type": "Credit",
+      "status": "Completed"
+    },
+    {
+      "id": "txn-3",
+      "date": "2026-12-20",
+      "description": "Processing fee settlement",
+      "source": "Stripe MCP",
+      "amount": 148,
+      "type": "Debit",
+      "status": "Completed"
+    },
+    {
+      "id": "txn-4",
+      "date": "2026-12-19",
+      "description": "Onboarding milestone deposit",
+      "source": "Bank ACH",
+      "amount": 1450,
+      "type": "Credit",
+      "status": "Processing"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "sections": {
+    "agents": {
+      "id": "agents",
+      "title": "Agents",
+      "subtitle": "Autonomous CRM and support assistants powered by connected workspace apps.",
+      "columns": {
+        "titleLabel": "Agent",
+        "accountLabel": "Trigger",
+        "valueLabel": "Runs (7d)"
+      },
+      "items": [
+        { "id": "ag-1", "title": "Deal Digest Agent", "account": "Notion + Slack", "owner": "Jane Moore", "status": "Active", "updatedAt": "10 mins ago", "value": "128 runs" },
+        { "id": "ag-2", "title": "Billing Concierge", "account": "Stripe MCP", "owner": "Liam Patel", "status": "Active", "updatedAt": "1 hour ago", "value": "64 runs" }
+      ]
+    },
+    "dashboard": {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "subtitle": "Cross-workspace overview across pipeline, finance, and active integrations.",
+      "columns": {
+        "titleLabel": "Metric",
+        "accountLabel": "Source",
+        "valueLabel": "Current"
+      },
+      "items": [
+        { "id": "db-1", "title": "Monthly Recurring Revenue", "account": "Stripe MCP", "owner": "Finance", "status": "Healthy", "updatedAt": "Today", "value": "$142,850" },
+        { "id": "db-2", "title": "Active Connected Apps", "account": "App Library", "owner": "Workspace", "status": "Synced", "updatedAt": "Live", "value": "7 apps" }
+      ]
+    },
+    "inbox": {
+      "id": "inbox",
+      "title": "Inbox",
+      "subtitle": "Unified triage queue for mentions, approvals, and customer updates.",
+      "columns": {
+        "titleLabel": "Notification",
+        "accountLabel": "Channel",
+        "valueLabel": "Priority"
+      },
+      "items": [
+        { "id": "ib-1", "title": "Payment settled for INV-2048", "account": "Stripe MCP", "owner": "Jane Moore", "status": "Unread", "updatedAt": "5 mins ago", "value": "Normal" },
+        { "id": "ib-2", "title": "New onboarding note from Brightline", "account": "Email inbox", "owner": "Sofia Chen", "status": "Unread", "updatedAt": "22 mins ago", "value": "High" }
+      ]
+    },
+    "messages": {
+      "id": "messages",
+      "title": "Messages",
+      "subtitle": "Threaded customer and internal conversations synced from Email and Slack.",
+      "columns": {
+        "titleLabel": "Thread",
+        "accountLabel": "Participant",
+        "valueLabel": "Replies"
+      },
+      "items": [
+        { "id": "ms-1", "title": "Q1 Renewal Timeline", "account": "Northstar Logistics", "owner": "Jane Moore", "status": "Open", "updatedAt": "14 mins ago", "value": "6 replies" },
+        { "id": "ms-2", "title": "SSO Metadata Exchange", "account": "Fjord Robotics", "owner": "Liam Patel", "status": "Replied", "updatedAt": "2 hours ago", "value": "4 replies" }
+      ]
+    },
+    "emails": {
+      "id": "emails",
+      "title": "Emails",
+      "subtitle": "Shared mailbox conversations threaded directly onto account timelines.",
+      "columns": {
+        "titleLabel": "Subject",
+        "accountLabel": "Recipient",
+        "valueLabel": "Status"
+      },
+      "items": [
+        { "id": "em-1", "title": "Welcome to Locally Enterprise", "account": "Hannah Kim", "owner": "Jane Moore", "status": "Delivered", "updatedAt": "Today", "value": "Opened" },
+        { "id": "em-2", "title": "Invoice INV-2050 Reminder", "account": "Daniel Okafor", "owner": "System", "status": "Sent", "updatedAt": "Yesterday", "value": "Pending" }
+      ]
+    },
+    "meetings": {
+      "id": "meetings",
+      "title": "Meetings",
+      "subtitle": "Upcoming customer check-ins synced with Google Calendar and Zoom.",
+      "columns": {
+        "titleLabel": "Meeting",
+        "accountLabel": "Account",
+        "valueLabel": "Time"
+      },
+      "items": [
+        { "id": "mt-1", "title": "Weekly Implementation Sync", "account": "Vance Studio", "owner": "Liam Patel", "status": "Scheduled", "updatedAt": "Today", "value": "2:00 PM" },
+        { "id": "mt-2", "title": "QBR & Roadmap Review", "account": "Brightline Health", "owner": "Jane Moore", "status": "Confirmed", "updatedAt": "Tomorrow", "value": "11:00 AM" }
+      ]
+    },
+    "tasks": {
+      "id": "tasks",
+      "title": "Tasks",
+      "subtitle": "Action items across onboarding, support escalations, and renewals.",
+      "columns": {
+        "titleLabel": "Task",
+        "accountLabel": "Account",
+        "valueLabel": "Due"
+      },
+      "items": [
+        { "id": "tk-1", "title": "Share security questionnaire PDF", "account": "Brightline Health", "owner": "Sofia Chen", "status": "In Progress", "updatedAt": "Today", "value": "Dec 24" },
+        { "id": "tk-2", "title": "Verify Stripe webhook endpoint", "account": "Northstar Logistics", "owner": "Jane Moore", "status": "Open", "updatedAt": "Yesterday", "value": "Dec 26" }
+      ]
+    },
+    "notes": {
+      "id": "notes",
+      "title": "Notes",
+      "subtitle": "Call summaries and account briefs linked with Notion and OneNote.",
+      "columns": {
+        "titleLabel": "Note",
+        "accountLabel": "Linked Account",
+        "valueLabel": "Author"
+      },
+      "items": [
+        { "id": "nt-1", "title": "Discovery Call Takeaways", "account": "Meridian Labs", "owner": "Jane Moore", "status": "Shared", "updatedAt": "2 hours ago", "value": "Jane Moore" },
+        { "id": "nt-2", "title": "Billing Migration Checklist", "account": "Kestrel Retail", "owner": "Liam Patel", "status": "Draft", "updatedAt": "Yesterday", "value": "Liam Patel" }
+      ]
+    },
+    "whiteboards": {
+      "id": "whiteboards",
+      "title": "Whiteboards",
+      "subtitle": "Visual architecture boards and customer journey diagrams.",
+      "columns": {
+        "titleLabel": "Board",
+        "accountLabel": "Team",
+        "valueLabel": "Collaborators"
+      },
+      "items": [
+        { "id": "wb-1", "title": "Onboarding Flow v3", "account": "Customer Success", "owner": "Jane Moore", "status": "Active", "updatedAt": "Today", "value": "4 members" },
+        { "id": "wb-2", "title": "Integration Data Map", "account": "Solutions", "owner": "Sofia Chen", "status": "Active", "updatedAt": "Dec 20", "value": "3 members" }
+      ]
+    },
+    "leads": {
+      "id": "leads",
+      "title": "Leads",
+      "subtitle": "Inbound prospects captured across connected forms and CRM workflows.",
+      "columns": {
+        "titleLabel": "Lead",
+        "accountLabel": "Company",
+        "valueLabel": "Est. Value"
+      },
+      "items": [
+        { "id": "ld-1", "title": "Arianna Silva", "account": "Meridian Labs", "owner": "Jane Moore", "status": "Qualified", "updatedAt": "1 hour ago", "value": "$18,000" },
+        { "id": "ld-2", "title": "Devon Brooks", "account": "Helios Commerce", "owner": "Liam Patel", "status": "Contacted", "updatedAt": "3 hours ago", "value": "$9,500" },
+        { "id": "ld-3", "title": "Mina Takahashi", "account": "Kanso AI", "owner": "Sofia Chen", "status": "New", "updatedAt": "Yesterday", "value": "$24,000" }
+      ]
+    },
+    "quotes": {
+      "id": "quotes",
+      "title": "Quotes",
+      "subtitle": "Active proposals waiting for customer approval or e-signature.",
+      "columns": {
+        "titleLabel": "Quote",
+        "accountLabel": "Customer",
+        "valueLabel": "Total"
+      },
+      "items": [
+        { "id": "qt-1", "title": "Q-1042 Annual Rollout", "account": "Northstar Logistics", "owner": "Jane Moore", "status": "Sent", "updatedAt": "Today", "value": "$50,400" },
+        { "id": "qt-2", "title": "Q-1043 Seat Add-on", "account": "Brightline Health", "owner": "Jane Moore", "status": "Draft", "updatedAt": "Yesterday", "value": "$12,000" }
+      ]
+    },
+    "contracts": {
+      "id": "contracts",
+      "title": "Contracts",
+      "subtitle": "Master service agreements and renewal schedules.",
+      "columns": {
+        "titleLabel": "Agreement",
+        "accountLabel": "Account",
+        "valueLabel": "Term"
+      },
+      "items": [
+        { "id": "ct-1", "title": "MSA-2026-09", "account": "Fjord Robotics", "owner": "Jane Moore", "status": "Signed", "updatedAt": "Dec 12", "value": "24 months" },
+        { "id": "ct-2", "title": "DPA Addendum", "account": "Brightline Health", "owner": "Liam Patel", "status": "In Review", "updatedAt": "Dec 19", "value": "12 months" }
+      ]
+    },
+    "products": {
+      "id": "products",
+      "title": "Products",
+      "subtitle": "Subscription tiers and add-on SKUs available in quotes.",
+      "columns": {
+        "titleLabel": "SKU Name",
+        "accountLabel": "Billing Cycle",
+        "valueLabel": "Unit Price"
+      },
+      "items": [
+        { "id": "pr-1", "title": "Locally Enterprise Seat", "account": "Monthly", "owner": "Catalog", "status": "Published", "updatedAt": "v4.2", "value": "$85 / seat" },
+        { "id": "pr-2", "title": "MCP Sync Add-on", "account": "Monthly", "owner": "Catalog", "status": "Published", "updatedAt": "v2.0", "value": "$199 / mo" }
+      ]
+    },
+    "network": {
+      "id": "network",
+      "title": "Network",
+      "subtitle": "Partner organizations and shared workspace connections.",
+      "columns": {
+        "titleLabel": "Partner",
+        "accountLabel": "Region",
+        "valueLabel": "Shared Deals"
+      },
+      "items": [
+        { "id": "nw-1", "title": "Atlas Advisory", "account": "North America", "owner": "Jane Moore", "status": "Connected", "updatedAt": "Active", "value": "14 deals" },
+        { "id": "nw-2", "title": "Nordic Systems", "account": "EMEA", "owner": "Liam Patel", "status": "Connected", "updatedAt": "Active", "value": "8 deals" }
+      ]
+    },
+    "helpdesk": {
+      "id": "helpdesk",
+      "title": "Helpdesk",
+      "subtitle": "Customer support queues synced with Email inbox and Slack.",
+      "columns": {
+        "titleLabel": "Ticket",
+        "accountLabel": "Requester",
+        "valueLabel": "Priority"
+      },
+      "items": [
+        { "id": "hd-1", "title": "#482 Webhook retry delay", "account": "Northstar Logistics", "owner": "Sofia Chen", "status": "Open", "updatedAt": "25 mins ago", "value": "High" },
+        { "id": "hd-2", "title": "#481 Invoice PDF branding", "account": "Vance Studio", "owner": "Liam Patel", "status": "Resolved", "updatedAt": "3 hours ago", "value": "Normal" }
+      ]
+    },
+    "documents": {
+      "id": "documents",
+      "title": "Documents",
+      "subtitle": "Shared proposals, onboarding guides, and account files.",
+      "columns": {
+        "titleLabel": "Document",
+        "accountLabel": "Linked Record",
+        "valueLabel": "Format"
+      },
+      "items": [
+        { "id": "dc-1", "title": "Q4 Onboarding Playbook", "account": "Vance Studio", "owner": "Jane Moore", "status": "Shared", "updatedAt": "Yesterday", "value": "PDF" },
+        { "id": "dc-2", "title": "Security Whitepaper 2026", "account": "Brightline Health", "owner": "Sofia Chen", "status": "Approved", "updatedAt": "Dec 14", "value": "Notion" }
+      ]
+    },
+    "workflows": {
+      "id": "workflows",
+      "title": "Workflows",
+      "subtitle": "Automated triggers connecting CRM records to Slack and Email.",
+      "columns": {
+        "titleLabel": "Workflow",
+        "accountLabel": "Trigger",
+        "valueLabel": "Runs (7d)"
+      },
+      "items": [
+        { "id": "wf-1", "title": "Notify #deals on signed quote", "account": "Quote Signed", "owner": "Jane Moore", "status": "Active", "updatedAt": "12 mins ago", "value": "42 runs" },
+        { "id": "wf-2", "title": "Create invoice via Stripe MCP", "account": "Deal Won", "owner": "System", "status": "Active", "updatedAt": "1 hour ago", "value": "19 runs" }
+      ]
+    },
+    "more": {
+      "id": "more",
+      "title": "More Tools",
+      "subtitle": "Additional workspace utilities, exports, and developer extensions.",
+      "columns": {
+        "titleLabel": "Utility",
+        "accountLabel": "Category",
+        "valueLabel": "Availability"
+      },
+      "items": [
+        { "id": "mr-1", "title": "CSV Bulk Importer", "account": "Data Tools", "owner": "Workspace", "status": "Ready", "updatedAt": "Built-in", "value": "Enabled" },
+        { "id": "mr-2", "title": "Webhook Inspector", "account": "Developer", "owner": "Workspace", "status": "Ready", "updatedAt": "Built-in", "value": "Enabled" }
+      ]
+    }
+  }
+}
